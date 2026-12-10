@@ -41,10 +41,16 @@ traced back to their sources.
   record and passes deterministic verification before a clinician reviews it. Includes PHI
   redaction, prompt-injection defences, run budgets, and a 39-case synthetic evaluation suite
   replayed in CI for two models. Synthetic data only.
+- [**GodotForge**](https://github.com/hengbolei/GodotForge): an AI development assistant inside
+  the Godot editor. It asks design questions, proposes a plan for the developer to confirm, flags
+  any change outside that plan for review, and routes every edit through the editor's undo
+  system. Changes are validated in a copy of the project, up to functional tests with simulated
+  input. Works with cloud or local models and exposes the project to other agents as an MCP server.
+  Windows beta.
 
 ### Toolbox
 
-- **Languages:** Python · SQL · JavaScript
+- **Languages:** Python · SQL · JavaScript · GDScript
 - **ML & data:** scikit-learn · LightGBM · XGBoost · CatBoost · pandas · SHAP
 - **Agents & LLMs:** MCP · tool-using agents · structured outputs · LLM evaluation
 - **Engineering:** FastAPI · PostgreSQL · OpenTelemetry · pytest · GitHub Actions · uv
